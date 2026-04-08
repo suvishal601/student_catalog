@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EEE - Previous Question Papers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fce7f3, #fdf2f8, #ffe4f0);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      padding: 40px 20px;
+      margin: 0;
+      color: #000000;
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+    h1, h2 {
+      text-align: center;
+      color: #000080;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+    .tab-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .tab-buttons button {
+      background: #000080;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      margin: 5px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 14px;
+    }
+    .tab-buttons button.active {
+      background: #00004d;
+      font-weight: 600;
+    }
+    .tab-buttons button:hover {
+      background: #00004d;
+    }
+    .search-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .search-box input {
+      width: 60%;
+      padding: 10px 15px;
+      border-radius: 25px;
+      border: 2px solid #000080;
+      outline: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+    .search-box input:focus {
+      box-shadow: 0 0 10px rgba(0, 0, 128, 0.3);
+    }
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.5s ease;
+    }
+    .tab-content.active {
+      display: block;
+    }
+    .table-wrapper {
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    thead {
+      background: #000080;
+      color: white;
+    }
+    th, td {
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+    tbody tr:nth-child(even) {
+      background-color: #fdf2f8;
+    }
+    tbody tr:hover {
+      background-color: #ffe4f0;
+      transform: scale(1.01);
+      transition: 0.3s;
+    }
+    a.pdf-link {
+      color: #000080;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a.pdf-link:hover {
+      text-decoration: underline;
+    }
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background: #000080;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    .back-btn:hover {
+      background: #00004d;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>EEE - Previous Question Papers</h1>
+
+  <div class="tab-buttons">
+    <button class="tab-btn active" data-tab="first-year">1st Year</button>
+    <button class="tab-btn" data-tab="iii-sem">III Semester</button>
+    <button class="tab-btn" data-tab="iv-sem">IV Semester</button>
+    <button class="tab-btn" data-tab="v-sem">V Semester</button>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search subjects...">
+  </div>
+
+  <!-- 1st Year -->
+  <div class="tab-content active" id="first-year">
+    <div class="table-wrapper">
+      <table class="subject-table">
+        <thead>
+          <tr><th>S.No</th><th>Subject</th><th>PDF</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>English-1</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>2</td><td>Mathematics-1</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>3</td><td>Physics</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>4</td><td>Chemistry</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>5</td><td>Electrical Engineering Material Science</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>6</td><td>Basic Electrical Technology</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- III Semester -->
+  <div class="tab-content" id="iii-sem">
+    <div class="table-wrapper">
+      <table class="subject-table">
+        <tbody>
+          <tr><td>1</td><td>Mathematics-II</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>2</td><td>Electrical Machines-II</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>3</td><td>AC Circuits and Transformers</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>4</td><td>Electronics Engineering</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>5</td><td>Programming in C</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- IV Semester -->
+  <div class="tab-content" id="iv-sem">
+    <div class="table-wrapper">
+      <table class="subject-table">
+        <tbody>
+          <tr><td>1</td><td>Electrical Installation and Estimation</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>2</td><td>Power Systems-I</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>3</td><td>Power Electronics and PLC</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>4</td><td>General Mechanical Energy</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>5</td><td>Electrical Machines-II</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- V Semester -->
+  <div class="tab-content" id="v-sem">
+    <div class="table-wrapper">
+      <table class="subject-table">
+        <tbody>
+          <tr><td>1</td><td>Industrial Management and Smart Technologies</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>2</td><td>Electrical Vehicle Energy</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>3</td><td>Power Systems-II</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>4</td><td>Digital Electronics and Microcontrollers</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>5</td><td>Electrical Utilisation and Traction</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Back to Department Catalog</a>
+</div>
+
+<script>
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const tabContents = document.querySelectorAll('.tab-content');
+
+  tabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabButtons.forEach(b => b.classList.remove('active'));
+      tabContents.forEach(tc => tc.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+      document.getElementById('searchInput').value = '';
+    });
+  });
+
+  const searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('keyup', function () {
+    const filter = searchInput.value.toLowerCase();
+    const rows = document.querySelectorAll('.tab-content.active tbody tr');
+    rows.forEach(row => {
+      row.style.display = row.textContent.toLowerCase().includes(filter) ? '' : 'none';
+    });
+  });
+</script>
+
+</body>
+</html>

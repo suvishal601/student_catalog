@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Department Catalog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f0f4f8;
+      padding: 40px 20px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* 🔵 Light Blue Glass Bubbles */
+    .bubble {
+      position: fixed;
+      border-radius: 50%;
+      background: rgba(59, 130, 246, 0.15);
+      backdrop-filter: blur(15px);
+      box-shadow:
+        inset 0 0 25px rgba(255,255,255,0.6),
+        0 10px 30px rgba(0,0,0,0.08);
+      z-index: 0;
+      animation: float 20s infinite ease-in-out;
+    }
+
+    .bubble.left-top {
+      width: 250px;
+      height: 250px;
+      top: 80px;
+      left: -120px;
+    }
+
+    .bubble.left-bottom {
+      width: 180px;
+      height: 180px;
+      bottom: 50px;
+      left: -90px;
+      animation-delay: 5s;
+    }
+
+    .bubble.right-top {
+      width: 300px;
+      height: 300px;
+      top: 150px;
+      right: -150px;
+      animation-delay: 3s;
+    }
+
+    .bubble.right-bottom {
+      width: 200px;
+      height: 200px;
+      bottom: 60px;
+      right: -100px;
+      animation-delay: 7s;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0px); }
+      50% { transform: translateY(40px); }
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2e4057;
+      position: relative;
+      z-index: 1;
+    }
+
+    .catalog {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card {
+      border-left: 6px solid #3b82f6;
+      border-radius: 16px;
+      padding: 20px;
+      background-color: #fff;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+      transition: transform 0.2s ease;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      font-size: 1.4rem;
+      color: #1e3a8a;
+      margin-bottom: 10px;
+    }
+
+    .info {
+      margin-bottom: 12px;
+      color: #444;
+    }
+
+    .resource-toggle {
+      background-color: #3b82f6;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      display: inline-block;
+      border: 2px solid #3b82f6;
+      cursor: pointer;
+      transition: 0.2s;
+      margin-bottom: 10px;
+    }
+
+    .resource-toggle:hover {
+      background-color: #fff;
+      color: #3b82f6;
+    }
+
+    .resource-list {
+      display: none;
+      margin-top: 10px;
+    }
+
+    .resource-list a {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+      color: #1e3a8a;
+      text-decoration: underline;
+    }
+
+    .resource-list h4 {
+      margin-top: 12px;
+      font-size: 0.95rem;
+      color: #1e3a8a;
+    }
+
+    /* Pastel backgrounds */
+    .pastel-cse { background-color: #e0f2fe; }
+    .pastel-ece { background-color: #fef9c3; }
+    .pastel-eee { background-color: #fce7f3; }
+    .pastel-mech { background-color: #d1fae5; }
+
+  </style>
+</head>
+
+<body>
+
+<!-- 🔵 Glass Bubbles -->
+<div class="bubble left-top"></div>
+<div class="bubble left-bottom"></div>
+<div class="bubble right-top"></div>
+<div class="bubble right-bottom"></div>
+
+<h1>Department Catalog - BVCITS Engineering College</h1>
+
+<div class="catalog">
+
+  <!-- CSE -->
+  <div class="card pastel-cse">
+    <h2>Computer Science Engineering (CME)</h2>
+    <p class="info">HOD: Sailaja madam </p>
+    <p class="info">Total Students: 171</p>
+    <div class="resource-toggle" onclick="toggleResources('cse')">Resources</div>
+    <div class="resource-list" id="cse">
+      <a href="cme-1st-year.html">1st Year Syllabus</a>
+      <a href="cme-2nd-year.html">2nd Year Syllabus</a>
+      <a href="cme-3rd-year.html">3rd Year Syllabus</a>
+
+      <h4>Faculties Information</h4>
+      <a href="cme-1st-year-faculty.html">1st Year</a>
+      <a href="cme-2nd-year-faculty.html">2nd Year</a>
+      <a href="cme-3rd-year-faculty.html">3rd Year</a>
+
+      <h4>Previous Question Papers</h4>
+      <a href="previous-question-papers-cme.html">Click Here</a>
+
+      <h4>Events & Announcements</h4>
+      <a href="events-announcements.html">Click Here</a>
+    </div>
+  </div>
+
+  <!-- ECE -->
+  <div class="card pastel-ece">
+    <h2>Electronics & Communication (ECE)</h2>
+    <p class="info">HOD: Madhuri madam and Sirisha madam</p>
+    <p class="info">Total Students: 65</p>
+    <div class="resource-toggle" onclick="toggleResources('ece')">Resources</div>
+    <div class="resource-list" id="ece">
+      <a href="1st-year-ece.html">1st Year Syllabus</a>
+      <a href="2nd-year-ece.html">2nd Year Syllabus</a>
+      <a href="3rd-year-ece.html">3rd Year Syllabus</a>
+
+      <h4>Faculties Information</h4>
+      <a href="1st-year-ece-faculty.html">1st Year</a>
+      <a href="2nd-year-ece-faculty.html">2nd Year</a>
+      <a href="3rd-year-ece-faculty.html">3rd Year</a>
+
+      <h4>Previous Question Papers</h4>
+      <a href="ece-previous-questions.html">Click Here</a>
+
+      <h4>Events & Announcements</h4>
+      <a href="events-announcements-ece.html">Click Here</a>
+    </div>
+  </div>
+
+  <!-- EEE -->
+  <div class="card pastel-eee">
+    <h2>Electrical Engineering (EEE)</h2>
+    <p class="info">HOD: Raj Gopal Sir</p>
+    <p class="info">Total Students: 12</p>
+    <div class="resource-toggle" onclick="toggleResources('eee')">Resources</div>
+    <div class="resource-list" id="eee">
+      <a href="1st-year-eee.html">1st Year Syllabus</a>
+      <a href="2nd-year-eee.html">2nd Year Syllabus</a>
+      <a href="3rd-year-eee.html">3rd Year Syllabus</a>
+
+      <h4>Faculties Information</h4>
+      <a href="1st-year-eee-faculty.html">1st Year</a>
+      <a href="2nd-year-eee-faculty.html">2nd Year</a>
+      <a href="3rd-year-eee-faculty.html">3rd Year</a>
+
+      <h4>Previous Question Papers</h4>
+      <a href="eee-previous-questions.html">Click Here</a>
+
+      <h4>Events & Announcements</h4>
+      <a href="events-announcements-eee.html">Click Here</a>
+    </div>
+  </div>
+
+  <!-- MECH -->
+  <div class="card pastel-mech">
+    <h2>Mechanical Engineering (MECH)</h2>
+    <p class="info">HOD: Phani Shankar Sir</p>
+    <p class="info">Total Students: 17</p>
+    <div class="resource-toggle" onclick="toggleResources('mech')">Resources</div>
+    <div class="resource-list" id="mech">
+      <a href="1st-year-mech.html">1st Year Syllabus</a>
+      <a href="2nd-year-mech.html">2nd Year Syllabus</a>
+      <a href="3rd-year-mech.html">3rd Year Syllabus</a>
+
+      <h4>Faculties Information</h4>
+      <a href="1st-year-mech-faculty.html">1st Year</a>
+      <a href="2nd-year-mech-faculty.html">2nd Year</a>
+      <a href="3rd-year-mech-faculty.html">3rd Year</a>
+
+      <h4>Previous Question Papers</h4>
+      <a href="mech-previous-questions.html">Click Here</a>
+
+      <h4>Events & Announcements</h4>
+      <a href="events-announcements-mech.html">Click Here</a>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function toggleResources(id) {
+    const element = document.getElementById(id);
+    element.style.display =
+      (element.style.display === 'block') ? 'none' : 'block';
+  }
+</script>
+
+</body>
+</html>

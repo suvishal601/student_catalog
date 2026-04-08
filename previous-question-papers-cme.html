@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CME - Previous Question Papers</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 40px 20px;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.tab-buttons button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  margin: 5px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.tab-buttons button.active {
+  background: #1e3a8a;
+}
+.search-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.search-box input {
+  width: 60%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 2px solid #3b82f6;
+}
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+thead {
+  background: #3b82f6;
+  color: white;
+}
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+a.pdf-link {
+  color: #2563eb;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>CME - Previous Question Papers</h1>
+
+<div class="tab-buttons">
+<button class="tab-btn active" data-tab="first-year">1st Year</button>
+<button class="tab-btn" data-tab="iii-sem">III Semester</button>
+<button class="tab-btn" data-tab="iv-sem">IV Semester</button>
+<button class="tab-btn" data-tab="v-sem">V Semester</button>
+</div>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search subjects...">
+</div>
+
+<!-- SAME PDF LINK -->
+<!-- CHANGE HERE ONLY IF NEEDED -->
+<script>
+const pdfLink = "file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf";
+</script>
+
+<!-- 1st Year -->
+<div class="tab-content active" id="first-year">
+<table>
+<tbody>
+<tr><td>1</td><td>English-1</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>2</td><td>Mathematics-1</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>3</td><td>Physics</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>4</td><td>Chemistry</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>5</td><td>C Language</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>6</td><td>BCE</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- III Sem -->
+<div class="tab-content" id="iii-sem">
+<table>
+<tbody>
+<tr><td>1</td><td>Mathematics-II</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>2</td><td>Digital Electronics</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>3</td><td>Operating Systems</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>4</td><td>Data Structures</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>5</td><td>DBMS</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- IV Sem -->
+<div class="tab-content" id="iv-sem">
+<table>
+<tbody>
+<tr><td>1</td><td>Software Engineering</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>2</td><td>Web Technologies</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>3</td><td>Computer Organization</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>4</td><td>OOP Java</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>5</td><td>Computer Networks</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- V Sem -->
+<div class="tab-content" id="v-sem">
+<table>
+<tbody>
+<tr><td>1</td><td>IME</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>2</td><td>Big Data</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>3</td><td>Android</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>4</td><td>IoT</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+<tr><td>5</td><td>Python</td><td><a class="pdf-link" href="" onclick="this.href=pdfLink">View PDF</a></td></tr>
+</tbody>
+</table>
+</div>
+
+</div>
+
+<script>
+// Tabs
+const tabButtons = document.querySelectorAll('.tab-btn');
+const tabContents = document.querySelectorAll('.tab-content');
+
+tabButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    tabButtons.forEach(b => b.classList.remove('active'));
+    tabContents.forEach(tc => tc.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.tab).classList.add('active');
+  });
+});
+
+// Search
+document.getElementById('searchInput').addEventListener('keyup', function () {
+  const filter = this.value.toLowerCase();
+  const rows = document.querySelectorAll('.tab-content.active tr');
+
+  rows.forEach(row => {
+    row.style.display = row.textContent.toLowerCase().includes(filter) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>

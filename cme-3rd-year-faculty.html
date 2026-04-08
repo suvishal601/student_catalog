@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CME - 3rd Year Faculty Information</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      animation: fadeIn 0.8s ease;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1e3a8a;
+      margin-bottom: 10px;
+    }
+
+    .search-box {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .search-box input {
+      width: 60%;
+      padding: 10px 15px;
+      border-radius: 25px;
+      border: 2px solid #3b82f6;
+      font-size: 14px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .search-box input:focus {
+      box-shadow: 0 0 10px rgba(59,130,246,0.4);
+    }
+
+    /* Tabs */
+    .tab-buttons {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .tab-buttons button {
+      background: #3b82f6;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      margin: 0 5px;
+      font-size: 14px;
+      cursor: pointer;
+      border-radius: 25px 25px 0 0;
+      transition: 0.3s;
+    }
+
+    .tab-buttons button.active {
+      background: #1e3a8a;
+      font-weight: 600;
+    }
+
+    .tab-buttons button:hover {
+      background: #2563eb;
+    }
+
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.6s ease;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      margin-top: 15px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    thead {
+      background: linear-gradient(45deg, #3b82f6, #1e3a8a);
+      color: white;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f1f5f9;
+    }
+
+    tbody tr:hover {
+      background-color: #dbeafe;
+      transform: scale(1.01);
+      transition: 0.3s;
+    }
+
+    .phone-link {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .phone-link:hover {
+      text-decoration: underline;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background: #3b82f6;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: white;
+      color: #3b82f6;
+      border: 2px solid #3b82f6;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Computer Science Engineering (CME)</h1>
+  <h1>3rd Year Faculty Information</h1>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search any subject, faculty, or qualification...">
+  </div>
+
+  <!-- Tabs -->
+  <div class="tab-buttons">
+    <button class="tab-btn active" data-tab="v">V Semester</button>
+  </div>
+
+  <!-- V SEM -->
+  <div class="tab-content active" id="v">
+    <div class="table-wrapper">
+      <table class="facultyTable">
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Faculty</th>
+            <th>Subject</th>
+            <th>Qualification</th>
+            <th>Cell</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>A. Rohith</td><td>IME</td><td>M.Tech</td><td><a href="tel:9876543210" class="phone-link">9876543210</a></td></tr>
+          <tr><td>2</td><td>S. Harini</td><td>Big Data and Cloud Computing</td><td>PhD</td><td><a href="tel:9765432109" class="phone-link">9765432109</a></td></tr>
+          <tr><td>3</td><td>K. Aditya</td><td>Android Programming</td><td>M.Tech</td><td><a href="tel:9654321098" class="phone-link">9654321098</a></td></tr>
+          <tr><td>4</td><td>R. Meghana</td><td>Internet of Things</td><td>M.Tech</td><td><a href="tel:9543210987" class="phone-link">9543210987</a></td></tr>
+          <tr><td>5</td><td>D. Vikram</td><td>Python Programming</td><td>B.Tech</td><td><a href="tel:9432109876" class="phone-link">9432109876</a></td></tr>
+          <tr><td>6</td><td>L. Swathi</td><td>Android Programming Lab</td><td>M.Tech</td><td><a href="tel:9321098765" class="phone-link">9321098765</a></td></tr>
+          <tr><td>7</td><td>M. Tejas</td><td>Python Programming Lab</td><td>B.Tech</td><td><a href="tel:9210987654" class="phone-link">9210987654</a></td></tr>
+          <tr><td>8</td><td>P. Kavitha</td><td>Life Skills</td><td>M.A</td><td><a href="tel:9109876543" class="phone-link">9109876543</a></td></tr>
+          <tr><td>9</td><td>V. Sandeep</td><td>Project Work</td><td>M.Tech</td><td><a href="tel:9098765432" class="phone-link">9098765432</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Back to Department Catalog</a>
+
+</div>
+
+<script>
+  // Search functionality
+  const searchInput = document.getElementById("searchInput");
+  searchInput.addEventListener("keyup", function () {
+    const filter = searchInput.value.toLowerCase();
+    const tables = document.querySelectorAll(".facultyTable");
+
+    tables.forEach(table => {
+      const rows = table.getElementsByTagName("tr");
+      for (let i = 1; i < rows.length; i++) {
+        const text = rows[i].textContent.toLowerCase();
+        rows[i].style.display = text.includes(filter) ? "" : "none";
+      }
+    });
+  });
+
+  // Tab toggle
+  const tabButtons = document.querySelectorAll(".tab-btn");
+  const tabContents = document.querySelectorAll(".tab-content");
+
+  tabButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      tabButtons.forEach(b => b.classList.remove("active"));
+      tabContents.forEach(tc => tc.classList.remove("active"));
+
+      btn.classList.add("active");
+      document.getElementById(btn.dataset.tab).classList.add("active");
+    });
+  });
+</script>
+
+</body>
+</html>

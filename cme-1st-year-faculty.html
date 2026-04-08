@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CME - 1st Year Faculty Information</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      animation: fadeIn 0.8s ease;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2563eb;
+      margin-bottom: 20px;
+    }
+
+    /* Search Box */
+    .search-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .search-box input {
+      width: 60%;
+      padding: 10px 15px;
+      border-radius: 25px;
+      border: 2px solid #3b82f6;
+      outline: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .search-box input:focus {
+      box-shadow: 0 0 10px rgba(59,130,246,0.4);
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    thead {
+      background: linear-gradient(45deg, #3b82f6, #1e3a8a);
+      color: white;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f1f5f9;
+    }
+
+    tbody tr:hover {
+      background-color: #dbeafe;
+      transform: scale(1.01);
+      transition: 0.3s;
+    }
+
+    .phone-link {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .phone-link:hover {
+      text-decoration: underline;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background: #3b82f6;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: white;
+      color: #3b82f6;
+      border: 2px solid #3b82f6;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Computer Science Engineering (CME)</h1>
+  <h2>1st Year Faculty Information</h2>
+
+  <!-- 🔍 Search Bar -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search by Faculty, Subject, or Qualification...">
+  </div>
+
+  <div class="table-wrapper">
+    <table id="facultyTable">
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Faculty</th>
+          <th>Subject</th>
+          <th>Qualification</th>
+          <th>Cell</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>K. Sruthi</td><td>English-1</td><td>M.Tech</td><td><a href="tel:9701565575" class="phone-link">9701565575</a></td></tr>
+        <tr><td>2</td><td>N. Naresh</td><td>Mathematics-1</td><td>Degree</td><td><a href="tel:6304961013" class="phone-link">6304961013</a></td></tr>
+        <tr><td>3</td><td>M. Ashok</td><td>Engineering Physics</td><td>B.Tech</td><td><a href="tel:9849873454" class="phone-link">9849873454</a></td></tr>
+        <tr><td>4</td><td>D. Sai</td><td>Engineering Chemistry</td><td>M.Tech</td><td><a href="tel:7678986543" class="phone-link">7678986543</a></td></tr>
+        <tr><td>5</td><td>S. Sailaja</td><td>Basics of Computer Engineering</td><td>M.Tech</td><td><a href="tel:7989036557" class="phone-link">7989036557</a></td></tr>
+        <tr><td>6</td><td>B. Sirisha</td><td>Programming in C</td><td>Degree</td><td><a href="tel:8989013456" class="phone-link">8989013456</a></td></tr>
+        <tr><td>7</td><td>D. Naresh</td><td>Engineering Drawing</td><td>M.Tech</td><td><a href="tel:7989036557" class="phone-link">7989036557</a></td></tr>
+        <tr><td>8</td><td>S. Harsha Kumar</td><td>Programming in C Lab</td><td>B.Tech</td><td><a href="tel:6304961013" class="phone-link">6304961013</a></td></tr>
+        <tr><td>9</td><td>G. Sowmya</td><td>Physics Lab</td><td>M.Sc</td><td><a href="tel:9701565575" class="phone-link">9701565575</a></td></tr>
+        <tr><td>10</td><td>L. Lalitha</td><td>Chemistry Lab</td><td>M.Tech</td><td><a href="tel:6304961013" class="phone-link">6304961013</a></td></tr>
+        <tr><td>11</td><td>A. Narayanarao</td><td>Computer Fundamentals Lab</td><td>M.Sc</td><td><a href="tel:9701565575" class="phone-link">9701565575</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <a href="index.html" class="back-btn">← Back to Department Catalog</a>
+
+</div>
+
+<script>
+  const searchInput = document.getElementById("searchInput");
+  const table = document.getElementById("facultyTable");
+  const rows = table.getElementsByTagName("tr");
+
+  searchInput.addEventListener("keyup", function () {
+    const filter = searchInput.value.toLowerCase();
+
+    for (let i = 1; i < rows.length; i++) {
+      const text = rows[i].textContent.toLowerCase();
+      rows[i].style.display = text.includes(filter) ? "" : "none";
+    }
+  });
+</script>
+
+</body>
+</html>

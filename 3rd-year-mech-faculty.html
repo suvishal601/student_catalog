@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MECH - 3rd Year Faculty Information</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+/* Cool Teal Gradient Theme */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #c0f0db, #7ed7b3); /* Cool teal gradient */
+  padding: 40px 20px;
+  margin: 0;
+  color: #0b3d2e; /* Dark green content */
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+h1, h2 {
+  text-align: center;
+  color: #045d56; /* Dark teal headings */
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Search Box */
+.search-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 60%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 2px solid #045d56;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  box-shadow: 0 0 10px rgba(4, 93, 86, 0.4);
+}
+
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+thead {
+  background: #045d56;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #c0f0db33; /* Light teal stripe */
+}
+
+tbody tr:hover {
+  background-color: #7ed7b333; /* Hover effect */
+  transform: scale(1.01);
+  transition: 0.3s;
+}
+
+/* Phone Link */
+.phone-link {
+  color: #045d56;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.phone-link:hover {
+  text-decoration: underline;
+}
+
+/* Back Button */
+.back-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: #045d56;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #023f38;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Mechanical Engineering (M)</h1>
+<h2>3rd Year Faculty Information</h2>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search by Faculty, Subject, or Qualification...">
+</div>
+
+<div class="table-wrapper">
+<table id="facultyTable">
+<thead>
+<tr>
+<th>S.No</th>
+<th>Faculty</th>
+<th>Subject</th>
+<th>Qualification</th>
+<th>Cell</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>K. Sruthi</td><td>IME</td><td>M.Tech</td><td><a href="tel:9701565575" class="phone-link">9701565575</a></td></tr>
+<tr><td>2</td><td>N. Naresh</td><td>Industrial enigineering and quality control</td><td>Degree</td><td><a href="tel:6304961013" class="phone-link">6304961013</a></td></tr>
+<tr><td>3</td><td>M. Ashok</td><td>Grenn energy and thermal systems</td><td>B.Tech</td><td><a href="tel:9849873454" class="phone-link">9849873454</a></td></tr>
+<tr><td>4</td><td>D. Sai</td><td>Industrial automation and 3D printing</td><td>M.Tech</td><td><a href="tel:7678986543" class="phone-link">7678986543</a></td></tr>
+<tr><td>5</td><td>S. Sailaja</td><td>Refrigeration and air conditioning</td><td>M.Tech</td><td><a href="tel:7989036557" class="phone-link">7989036557</a></td></tr>
+<tr><td>6</td><td>B. Sirisha</td><td>CAD lab practice</td><td>Degree</td><td><a href="tel:8989013456" class="phone-link">8989013456</a></td></tr>
+<tr><td>7</td><td>D. Naresh</td><td>CAM lab practice</td><td>M.Tech</td><td><a href="tel:7989036557" class="phone-link">7989036557</a></td></tr>
+<tr><td>8</td><td>S. Harsha Kumar</td><td>Life skills Lab</td><td>B.Tech</td><td><a href="tel:6304961013" class="phone-link">6304961013</a></td></tr>
+<tr><td>9</td><td>G. Sowmya</td><td>Refrigeration and air conditoining Lab</td><td>M.Sc</td><td><a href="tel:9701565575" class="phone-link">9701565575</a></td></tr>
+<tr><td>10</td><td>L. Lalitha</td><td>Training cum production workshop</td><td>M.Tech</td><td><a href="tel:6304961013" class="phone-link">6304961013</a></td></tr>
+<tr><td>11</td><td>A. Narayanarao</td><td>project work</td><td>M.Sc</td><td><a href="tel:9701565575" class="phone-link">9701565575</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<a href="index.html" class="back-btn">← Back to Department Catalog</a>
+
+</div>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const table = document.getElementById("facultyTable");
+const rows = table.getElementsByTagName("tr");
+
+searchInput.addEventListener("keyup", function () {
+  const filter = searchInput.value.toLowerCase();
+  for (let i = 1; i < rows.length; i++) {
+    const text = rows[i].textContent.toLowerCase();
+    rows[i].style.display = text.includes(filter) ? "" : "none";
+  }
+});
+</script>
+
+</body>
+</html>

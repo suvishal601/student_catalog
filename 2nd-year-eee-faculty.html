@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EEE - 2nd Year Faculty Information</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+/* Soft Light Pink Animated Background */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fce7f3, #fdf2f8, #ffe4f0);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  padding: 40px 20px;
+  margin: 0;
+  color: #000000;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: #000080;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Search Box */
+.search-box {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  width: 60%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 2px solid #000080;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  box-shadow: 0 0 10px rgba(0, 0, 128, 0.3);
+}
+
+/* Tab Buttons */
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.tab-buttons button {
+  background: #000080;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  margin: 0 5px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 25px 25px 0 0;
+  transition: 0.3s;
+}
+
+.tab-buttons button.active {
+  background: #00004d;
+  font-weight: 600;
+}
+
+/* Tab Content */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+thead {
+  background: #000080;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #fdf2f8;
+}
+
+tbody tr:hover {
+  background-color: #ffe4f0;
+  transform: scale(1.01);
+  transition: 0.3s;
+}
+
+/* Phone Link */
+.phone-link {
+  color: #000080;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.phone-link:hover {
+  text-decoration: underline;
+}
+
+/* Back Button */
+.back-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: #000080;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #00004d;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Electrical And ELectronics Engineering (EEE)</h1>
+<h1>2nd Year Faculty Information</h1>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search by Faculty, Subject, or Qualification...">
+</div>
+
+<div class="tab-buttons">
+  <button class="tab-btn active" data-tab="iii">III Semester</button>
+  <button class="tab-btn" data-tab="iv">IV Semester</button>
+</div>
+
+<!-- III Semester -->
+<div class="tab-content active" id="iii">
+  <div class="table-wrapper">
+    <table class="facultyTable">
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Faculty</th>
+          <th>Subject</th>
+          <th>Qualification</th>
+          <th>Cell</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>R. Kavya</td><td>Mathematics-II</td><td>M.Tech</td><td><a href="tel:9848123456" class="phone-link">9848123456</a></td></tr>
+        <tr><td>2</td><td>S. Rahul</td><td>Electrical Machines-I</td><td>B.Tech</td><td><a href="tel:9701234567" class="phone-link">9701234567</a></td></tr>
+        <tr><td>3</td><td>P. Madhav</td><td>AC circuits and transformers</td><td>M.Tech</td><td><a href="tel:9867452310" class="phone-link">9867452310</a></td></tr>
+        <tr><td>4</td><td>D. Sneha</td><td>Electronics Engineering</td><td>M.Tech</td><td><a href="tel:9123456780" class="phone-link">9123456780</a></td></tr>
+        <tr><td>5</td><td>K. Vamsi</td><td>Programming in C</td><td>PhD</td><td><a href="tel:9988776655" class="phone-link">9988776655</a></td></tr>
+        <tr><td>6</td><td>M. Divya</td><td>Electrical CAD Lab</td><td>B.Tech</td><td><a href="tel:9345612789" class="phone-link">9345612789</a></td></tr>
+        <tr><td>7</td><td>T. Arun</td><td>Electrical Machines-I Lab</td><td>M.Tech</td><td><a href="tel:9876543210" class="phone-link">9876543210</a></td></tr>
+        <tr><td>8</td><td>N. Priyanka</td><td>Circuits and Transformers Lab</td><td>M.A</td><td><a href="tel:9012345678" class="phone-link">9012345678</a></td></tr>
+        <tr><td>9</td><td>L. Sandeep</td><td>Programming in C Lab</td><td>M.Tech</td><td><a href="tel:9090909090" class="phone-link">9090909090</a></td></tr>
+        <tr><td>10</td><td>L. Sandeep</td><td>Electronics Engineering Lab</td><td>M.Tech</td><td><a href="tel:9090909090" class="phone-link">9090909090</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- IV Semester -->
+<div class="tab-content" id="iv">
+  <div class="table-wrapper">
+    <table class="facultyTable">
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Faculty</th>
+          <th>Subject</th>
+          <th>Qualification</th>
+          <th>Cell</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>A. Rohith</td><td>Electrical Installation and Estimation</td><td>MBA</td><td><a href="tel:9887456123" class="phone-link">9887456123</a></td></tr>
+        <tr><td>2</td><td>S. Harini</td><td>Electrical Machines-II</td><td>M.Tech</td><td><a href="tel:9776543210" class="phone-link">9776543210</a></td></tr>
+        <tr><td>3</td><td>K. Aditya</td><td>Power Systems-I</td><td>M.Tech</td><td><a href="tel:9665432109" class="phone-link">9665432109</a></td></tr>
+        <tr><td>4</td><td>R. Meghana</td><td>Power Electronics and PLC</td><td>M.Tech</td><td><a href="tel:9554321098" class="phone-link">9554321098</a></td></tr>
+        <tr><td>5</td><td>D. Vikram</td><td>General Mechanical Engineering</td><td>B.Tech</td><td><a href="tel:9443210987" class="phone-link">9443210987</a></td></tr>
+        <tr><td>6</td><td>L. Swathi</td><td>Electrical Engineering Drawing Lab</td><td>M.Tech</td><td><a href="tel:9332109876" class="phone-link">9332109876</a></td></tr>
+        <tr><td>7</td><td>M. Tejas</td><td>Electrical Machines-II Lab</td><td>B.Tech</td><td><a href="tel:9221098765" class="phone-link">9221098765</a></td></tr>
+        <tr><td>8</td><td>P. Kavitha</td><td>Communication Skills</td><td>M.A</td><td><a href="tel:9110987654" class="phone-link">9110987654</a></td></tr>
+        <tr><td>9</td><td>V. Sandeep</td><td>Power Electronics Lab</td><td>M.Tech</td><td><a href="tel:9009876543" class="phone-link">9009876543</a></td></tr>
+        <tr><td>10</td><td>V. Sandeep</td><td>Hybrid Power Systems Lab</td><td>M.Tech</td><td><a href="tel:9009876543" class="phone-link">9009876543</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<a href="index.html" class="back-btn">← Back to Department Catalog</a>
+
+</div>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+searchInput.addEventListener("keyup", function () {
+  const filter = searchInput.value.toLowerCase();
+  const tables = document.querySelectorAll(".facultyTable");
+  tables.forEach(table => {
+    const rows = table.getElementsByTagName("tr");
+    for (let i = 1; i < rows.length; i++) {
+      const text = rows[i].textContent.toLowerCase();
+      rows[i].style.display = text.includes(filter) ? "" : "none";
+    }
+  });
+});
+
+const tabButtons = document.querySelectorAll(".tab-btn");
+const tabContents = document.querySelectorAll(".tab-content");
+
+tabButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    tabButtons.forEach(b => b.classList.remove("active"));
+    tabContents.forEach(tc => tc.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById(btn.dataset.tab).classList.add("active");
+  });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events and Announcements</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+  margin: 0;
+  padding: 40px 20px;
+  overflow-x: hidden;
+}
+
+/* 3D Animated Background */
+.bg-shape {
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  background: linear-gradient(45deg, #3b82f6, #1e3a8a);
+  opacity: 0.07;
+  border-radius: 50%;
+  animation: float 15s infinite ease-in-out;
+  z-index: 0;
+}
+
+.bg-shape:nth-child(1) {
+  top: -120px;
+  left: -120px;
+}
+
+.bg-shape:nth-child(2) {
+  bottom: -150px;
+  right: -150px;
+  animation-delay: 6s;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(60px) rotate(180deg); }
+}
+
+.container {
+  position: relative;
+  max-width: 1200px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  z-index: 1;
+  animation: fadeIn 1s ease;
+}
+
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 24px;
+  color: #2563eb;
+  margin: 50px 0 25px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* 3D Cards */
+.card {
+  background: linear-gradient(145deg, #ffffff, #e6f0ff);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.08),
+              -8px -8px 20px rgba(255,255,255,0.9);
+  transition: 0.4s;
+  transform-style: preserve-3d;
+}
+
+.card:hover {
+  transform: translateY(-10px) rotateX(5deg) rotateY(-5deg);
+  box-shadow: 15px 15px 30px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #334155;
+}
+
+/* Important Dates Styling */
+.date-card {
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  border-left: 6px solid #1e3a8a;
+}
+
+.tag {
+  display: inline-block;
+  background: #3b82f6;
+  color: white;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+/* Timeline Announcements */
+.announcement-wrapper {
+  margin-top: 30px;
+  border-left: 4px solid #3b82f6;
+  padding-left: 30px;
+}
+
+.announcement-item {
+  position: relative;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: linear-gradient(145deg, #ffffff, #f1f5ff);
+  border-radius: 12px;
+  box-shadow: 6px 6px 18px rgba(0,0,0,0.07);
+  transition: 0.4s ease;
+}
+
+.announcement-item::before {
+  content: "";
+  position: absolute;
+  left: -38px;
+  top: 25px;
+  width: 16px;
+  height: 16px;
+  background: #2563eb;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(37,99,235,0.6);
+}
+
+.announcement-item:hover {
+  transform: translateX(10px);
+  box-shadow: 10px 10px 25px rgba(0,0,0,0.12);
+}
+
+.announcement-item h3 {
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+
+.announcement-item p {
+  font-size: 14px;
+  color: #475569;
+}
+
+.announcement-item a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 14px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 20px;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.announcement-item a:hover {
+  background: white;
+  color: #3b82f6;
+  border: 2px solid #3b82f6;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-shape"></div>
+<div class="bg-shape"></div>
+
+<div class="container">
+
+<h1>Events and Announcements</h1>
+
+<!-- EVENTS -->
+<div class="section-title">🚀 Upcoming Events</div>
+<div class="grid">
+
+<div class="card">
+<h3>Technical Fest</h3>
+<p>Date: 20 March 2026</p>
+</div>
+
+<div class="card">
+<h3>Hackathon Event</h3>
+<p>Date: 28 March 2026</p>
+</div>
+
+<div class="card">
+<h3>National Level Project Expo</h3>
+<p>Date: 10 April 2026</p>
+</div>
+
+<div class="card">
+<h3>Placement Training Program</h3>
+<p>Date: 15 April 2026</p>
+</div>
+
+<div class="card">
+<h3>Workshop on Emerging Technologies</h3>
+<p>Date: 25 April 2026</p>
+</div>
+
+</div>
+
+<!-- IMPORTANT DATES -->
+<div class="section-title">📅 Important Dates</div>
+<div class="grid">
+
+<div class="card date-card">
+<span class="tag">Final Year</span>
+<h3>Internal Exams</h3>
+<p>9th – 14th March 2026</p>
+</div>
+
+<div class="card date-card">
+<span class="tag">Final Year</span>
+<h3>Mid Exams</h3>
+<p>23, 24, 25 March 2026</p>
+</div>
+
+<div class="card date-card">
+<span class="tag">Final Year</span>
+<h3>External Exams</h3>
+<p>26, 27, 28 March 2026</p>
+</div>
+
+<div class="card date-card">
+<h3>1st Year Final Exams</h3>
+<p>Starts from 23 March 2026</p>
+</div>
+
+<div class="card date-card">
+<h3>2nd & 3rd Year Final Exams</h3>
+<p>Starts from 3 April 2026</p>
+</div>
+
+<div class="card date-card">
+<h3>Exam Fee Payment Schedule</h3>
+<p>Start: 05-02-2026</p>
+<p>Without Penalty: 23-02-2026</p>
+<p>With Penalty: 27-02-2026</p>
+<p>Tatkal Scheme: 21-03-2026</p>
+</div>
+
+</div>
+
+<!-- ANNOUNCEMENTS -->
+<div class="section-title">📢 Announcements</div>
+
+<div class="announcement-wrapper">
+
+<div class="announcement-item">
+<h3>Pay Examination Fee</h3>
+<p>Students can complete their examination fee payment through the official online portal.</p>
+<a href="https://sbtet.ap.gov.in/APSBTET/registerCTwenty.do">Proceed to Payment</a>
+</div>
+
+<div class="announcement-item">
+<h3>Pay ECET Examination Fee</h3>
+<p>Eligible students can pay the ECET examination fee using the official portal.</p>
+<a href="https://cets.apsche.ap.gov.in/ECET/ECET/ECET_PaymentGatewaypage">Pay ECET Fee</a>
+</div>
+
+<div class="announcement-item">
+<h3>Backlog Payment</h3>
+<p>Students with backlog subjects can clear pending payments here.</p>
+<a href="https://sbtet.ap.gov.in/APSBTET/registerCTwenty.do">Backlogs payment</a>
+</div>
+
+<div class="announcement-item">
+<h3>Student Portal Access</h3>
+<p>Access academic Practical marks, attendance details and exam updates via the student portal.</p>
+<a href="https://apsbtet.net/studentportal/screens/mainstudentinfo.aspx">Visit Portal</a>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

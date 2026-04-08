@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MECH - Previous Question Papers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* Cool Teal Gradient Theme */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #c0f0db, #7ed7b3);
+      padding: 40px;
+      color: #0b3d2e;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #045d56;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      margin-top: 25px;
+      color: #045d56;
+      font-weight: 600;
+    }
+
+    /* Tabs */
+    .tab-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .tab-buttons button {
+      background: #045d56;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      margin: 5px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 14px;
+    }
+
+    .tab-buttons button.active {
+      background: #023f38;
+      font-weight: 600;
+    }
+
+    .tab-buttons button:hover {
+      background: #023f38;
+    }
+
+    /* Search Box */
+    .search-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .search-box input {
+      width: 60%;
+      padding: 10px 15px;
+      border-radius: 25px;
+      border: 2px solid #045d56;
+      outline: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .search-box input:focus {
+      box-shadow: 0 0 10px rgba(4, 93, 86, 0.3);
+    }
+
+    /* Tab Content */
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.5s ease;
+    }
+    .tab-content.active {
+      display: block;
+    }
+
+    /* Table Styling */
+    .table-wrapper {
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    thead {
+      background: #045d56;
+      color: white;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #c0f0db66; /* Light teal */
+    }
+
+    tbody tr:hover {
+      background-color: #7ed7b333;
+      transform: scale(1.01);
+      transition: 0.3s;
+    }
+
+    a.pdf-link {
+      color: #045d56;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a.pdf-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Back Button */
+    .back-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #045d56;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #023f38;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>MECH - Previous Question Papers</h1>
+
+  <!-- Tabs -->
+  <div class="tab-buttons">
+    <button class="tab-btn active" data-tab="first-year">1st Year</button>
+    <button class="tab-btn" data-tab="iii-sem">III Semester</button>
+    <button class="tab-btn" data-tab="iv-sem">IV Semester</button>
+    <button class="tab-btn" data-tab="v-sem">V Semester</button>
+  </div>
+
+  <!-- Search Box -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search subjects...">
+  </div>
+
+  <!-- 1st Year -->
+  <div class="tab-content active" id="first-year">
+    <div class="table-wrapper">
+      <table class="subject-table">
+        <thead>
+          <tr><th>S.No</th><th>Subject</th><th>PDF</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>English-1</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>2</td><td>Mathematics-1</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>3</td><td>Physics</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>4</td><td>Chemistry</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>5</td><td>Engineering Mechanics</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>6</td><td>Basic Manufacturing Process</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- III Semester -->
+  <div class="tab-content" id="iii-sem">
+    <div class="table-wrapper">
+      <table class="subject-table">
+        <thead>
+          <tr><th>S.No</th><th>Subject</th><th>PDF</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Mathematics-II</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>2</td><td>Applied Electrical and Electronics</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>3</td><td>Thermal Energy-I</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>4</td><td>Strength of Materials</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>5</td><td>Manufacturing Technology</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- IV Semester -->
+  <div class="tab-content" id="iv-sem">
+    <div class="table-wrapper">
+      <table class="subject-table">
+        <thead>
+          <tr><th>S.No</th><th>Subject</th><th>PDF</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Design of Machine Elements</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>2</td><td>Hydraulics and Fluid Power Systems</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>3</td><td>Thermal Energy-II</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>4</td><td>Engineering Materials</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>5</td><td>Manufacturing Technology</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- V Semester -->
+  <div class="tab-content" id="v-sem">
+    <div class="table-wrapper">
+      <table class="subject-table">
+        <thead>
+          <tr><th>S.No</th><th>Subject</th><th>PDF</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>IME</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>2</td><td>Industrial Engineering and Quality Control</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>3</td><td>Green Energy and Thermal Systems</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>4</td><td>Industrial Automation and 3D Printing</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+          <tr><td>5</td><td>Refrigeration and Air Conditioning</td><td><a class="pdf-link" href="file:///C:/Users/suvishal/OneDrive/pro%20project/English1.pdf">View PDF</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Back to Department Catalog</a>
+</div>
+
+<script>
+  // Tab toggle
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const tabContents = document.querySelectorAll('.tab-content');
+
+  tabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabButtons.forEach(b => b.classList.remove('active'));
+      tabContents.forEach(tc => tc.classList.remove('active'));
+
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+      document.getElementById('searchInput').value = '';
+    });
+  });
+
+  // Search functionality
+  const searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('keyup', function () {
+    const filter = searchInput.value.toLowerCase();
+    const activeTable = document.querySelector('.tab-content.active .subject-table tbody');
+    const rows = activeTable.getElementsByTagName('tr');
+
+    for (let i = 0; i < rows.length; i++) {
+      const text = rows[i].textContent.toLowerCase();
+      rows[i].style.display = text.includes(filter) ? '' : 'none';
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EEE - 1st Year Faculty Information</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+/* Soft Light Pink Animated Background */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fce7f3, #fdf2f8, #ffe4f0);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  padding: 40px 20px;
+  margin: 0;
+  color: #000000;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+h1, h2 {
+  text-align: center;
+  color: #000080;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Search Box */
+.search-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 60%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 2px solid #000080;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  box-shadow: 0 0 10px rgba(0, 0, 128, 0.3);
+}
+
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+thead {
+  background: #000080;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #fdf2f8;
+}
+
+tbody tr:hover {
+  background-color: #ffe4f0;
+  transform: scale(1.01);
+  transition: 0.3s;
+}
+
+/* Phone Link */
+.phone-link {
+  color: #000080;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.phone-link:hover {
+  text-decoration: underline;
+}
+
+/* Back Button */
+.back-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: #000080;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #00004d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Electrical And Electronics Engineering (EEE)</h1>
+<h2>3rd Year Faculty Information</h2>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search by Faculty, Subject, or Qualification...">
+</div>
+
+<div class="table-wrapper">
+<table id="facultyTable">
+<thead>
+<tr>
+<th>S.No</th>
+<th>Faculty</th>
+<th>Subject</th>
+<th>Qualification</th>
+<th>Cell</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>K. Sruthi</td><td>Industrial management and smart technologies</td><td>M.Tech</td><td><a href="tel:9701565575" class="phone-link">9701565575</a></td></tr>
+<tr><td>2</td><td>N. Naresh</td><td>Electrical vehicle energy</td><td>Degree</td><td><a href="tel:6304961013" class="phone-link">6304961013</a></td></tr>
+<tr><td>3</td><td>M. Ashok</td><td>power Systems-II</td><td>B.Tech</td><td><a href="tel:9849873454" class="phone-link">9849873454</a></td></tr>
+<tr><td>4</td><td>D. Sai</td><td>Digital Electronics and micro controllers</td><td>M.Tech</td><td><a href="tel:7678986543" class="phone-link">7678986543</a></td></tr>
+<tr><td>5</td><td>S. Sailaja</td><td>Electrical utilisation and traction</td><td>M.Tech</td><td><a href="tel:7989036557" class="phone-link">7989036557</a></td></tr>
+<tr><td>6</td><td>B. Sirisha</td><td>MATLAB practice Lab</td><td>Degree</td><td><a href="tel:8989013456" class="phone-link">8989013456</a></td></tr>
+<tr><td>7</td><td>D. Naresh</td><td>PLC and SCADA Lab</td><td>M.Tech</td><td><a href="tel:7989036557" class="phone-link">7989036557</a></td></tr>
+<tr><td>8</td><td>S. Harsha Kumar</td><td>Life skills Lab</td><td>B.Tech</td><td><a href="tel:6304961013" class="phone-link">6304961013</a></td></tr>
+<tr><td>9</td><td>G. Sowmya</td><td>Digital electronics and micro controllers Lab</td><td>M.Sc</td><td><a href="tel:9701565575" class="phone-link">9701565575</a></td></tr>
+<tr><td>10</td><td>L. Lalitha</td><td>project work</td><td>M.Tech</td><td><a href="tel:6304961013" class="phone-link">6304961013</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<a href="index.html" class="back-btn">← Back to Department Catalog</a>
+
+</div>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const table = document.getElementById("facultyTable");
+const rows = table.getElementsByTagName("tr");
+
+searchInput.addEventListener("keyup", function () {
+  const filter = searchInput.value.toLowerCase();
+  for (let i = 1; i < rows.length; i++) {
+    const text = rows[i].textContent.toLowerCase();
+    rows[i].style.display = text.includes(filter) ? "" : "none";
+  }
+});
+</script>
+
+</body>
+</html>
